@@ -106,7 +106,7 @@ $ git clone https://github.com/mirror/busybox.git && cd busybox && git checkout 
 Clone Linux Kernel
 
 ``` shell
-git clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git && cd linux && git checkout v6.2 && cd ..
+$ git clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git && cd linux && git checkout v6.2 && cd ..
 ```
 
 ## 编译Linux Kernel
@@ -159,7 +159,7 @@ $ make -j$(nproc)
 进入busybox目录
 
 ``` shell
-cd busybox
+$ cd busybox
 ```
 
 导出环境变量
@@ -288,7 +288,7 @@ $ sudo losetup -d /dev/loop0
 进入U-Boot目录
 
 ``` shell
-cd u-boot
+$ cd u-boot
 ```
 
 导出环境变量
@@ -326,7 +326,7 @@ U-Boot 二进制文件位于 `./u-boot.bin`。
 进入OpenSBI目录
 
 ``` shell
-cd opensbi
+$ cd opensbi
 ```
 
 导出环境变量
@@ -376,7 +376,7 @@ $ qemu-system-riscv64 -M virt -smp 4 -m 256M -nographic \
 进入OpenSBI目录
 
 ``` shell
-cd opensbi
+$ cd opensbi
 ```
 
 导出环境变量
@@ -392,7 +392,7 @@ $ export CROSS_COMPILE=riscv64-linux-gnu-
 $ make all PLATFORM=generic PLATFORM_RISCV_XLEN=64 -j$(nproc)
 ```
 
-本小节将使用 QEMU 可以运行的输出文件 `build/platform/generic/firmware/fw_jump.elf`。
+本小节将使用 QEMU 可以运行的输出文件 `build/platform/generic/firmware/fw_jump.bin`。
 
 ### 使用OpenSBI `fw_jump`固件启动Linux Kernel
 
@@ -437,7 +437,7 @@ $ export CROSS_COMPILE=riscv64-linux-gnu-
 $ make all PLATFORM=generic PLATFORM_RISCV_XLEN=64 -j$(nproc)
 ```
 
-本小节将使用 QEMU 可以运行的输出文件 `build/platform/generic/firmware/fw_dynamic.elf`。
+本小节将使用 QEMU 可以运行的输出文件 `build/platform/generic/firmware/fw_dynamic.bin`。
 
 ### 编译U-Boot SPL
 
